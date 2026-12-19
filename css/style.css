@@ -1,0 +1,88 @@
+body{
+    background-color: beige;
+    gap: 20px;
+}
+
+#navBar{
+    width: 98%;
+    border: 2px solid black;
+    height: 100px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    padding-right: 10px;
+}
+
+hr{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.menu{
+    width: 100%;
+    gap: 10px;
+    display: flex;
+}
+
+.plat{
+    border: 2px solid black;
+    padding: 15px;
+    width: 20%;
+}
+
+#logo{
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    background-color: blue;
+    margin: 6px;
+}
+
+
+.banniere{
+    width: 98%;
+    border: 2px solid red;
+    height: 700px;
+    background: url('https://plus.unsplash.com/premium_photo-1661883237884-263e8de8869b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    opacity: 0.5;
+}
+
+/*
+img{
+    margin-top: 20px;
+    width: 50%;
+    height: 120px;
+    opacity: 0.25;
+}*/
+
+.description{
+    color: white;
+    font-size: xx-large;
+}
+.btn{
+  background-color: blue;
+  padding: 20px;
+  color: white;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+@media  (max-width:768px) {
+
+    body{
+        flex-direction: column;
+    }
+}
