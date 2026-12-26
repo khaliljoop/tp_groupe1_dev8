@@ -92,6 +92,12 @@ img{
   border-radius: 10px;
 }
 
+.galerie{
+    display: flex;
+    margin-top: 20px;
+    border: solid 2px black;
+}
+
 @media  (max-width:768px) {
 
     body{
